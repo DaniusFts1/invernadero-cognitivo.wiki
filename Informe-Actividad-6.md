@@ -55,15 +55,15 @@ window.speechSynthesis.speak(voz);
 
 **Captura 1.** Aplicación al abrirse, con los campos vacíos.
 
-![Captura 1: aplicación con los campos vacíos](https://raw.githubusercontent.com/DaniusFts1/invernadero-cognitivo/main/captura1.png)
+![Captura 1: aplicación con los campos vacíos](https://raw.githubusercontent.com/DaniusFts1/invernadero-cognitivo/main/captura1.png.png)
 
 **Captura 2.** Lectura simulada (10 °C, 66 %, pH 5,3) y reporte en español: «El invernadero tiene Temperatura Baja, Humedad Normal y pH Ácido».
 
-![Captura 2: reporte en español](https://raw.githubusercontent.com/DaniusFts1/invernadero-cognitivo/main/captura2.png)
+![Captura 2: reporte en español](https://raw.githubusercontent.com/DaniusFts1/invernadero-cognitivo/main/captura2.png.png)
 
 **Captura 3.** Lectura simulada (24 °C, 76 %, pH 7,5) y reporte en inglés: «The greenhouse has Normal Temperature, High Humidity and Alkaline pH».
 
-![Captura 3: reporte en inglés](https://raw.githubusercontent.com/DaniusFts1/invernadero-cognitivo/main/captura3.png)
+![Captura 3: reporte en inglés](https://raw.githubusercontent.com/DaniusFts1/invernadero-cognitivo/main/captura3.png.png)
 
 ## Conclusiones
 
